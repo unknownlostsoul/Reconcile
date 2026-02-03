@@ -1,0 +1,47 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>For You</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Lora:wght@400;500&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/gsap@3/dist/gsap.min.js"></script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- BACKGROUND -->
+  <div class="background">
+    <div class="slideshow"></div>
+    <div class="floating-hearts"></div>
+    <div class="glowing-particles"></div>
+  </div>
+
+  <!-- BOOK -->
+  <div class="book-container">
+    <div class="book">
+      <div class="page back" id="backPage"></div>
+      <div class="page front" id="frontPage"></div>
+    </div>
+  </div>
+
+  <!-- CONTROLS -->
+<div class="controls">
+  <button id="prevBtn">◀</button>
+  <button id="playPauseBtn">▶️ Play Music</button> <!-- NEW -->
+  <button id="nextBtn">▶</button>
+</div>
+
+
+  <!-- ADD PAGE FLIP SOUND FILE HERE -->
+  <audio id="flipSound" src="page-flip.mp3" preload="auto"></audio>
+
+<audio id="bgMusic" src="Bariye Dao(বড়য় দও )-Lyrical  Chalo Paltai  Prosenjit  Anupam Roy  Haranath Chakraborty I SVF.mp3" loop></audio>
+
+
+  <script src="script.js"></script>
+</body>
+</html>

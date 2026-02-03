@@ -1,0 +1,151 @@
+/* style.css */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  height: 100vh;
+  overflow: hidden;
+  font-family: 'Lora', serif;
+  background: #111;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* BACKGROUND */
+.background {
+  position: fixed;
+  inset: 0;
+  z-index: -10;
+}
+
+/* SLIDESHOW */
+.slideshow img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 2.5s ease;
+}
+.slideshow img.active { opacity: 1; }
+
+/* HEARTS */
+.heart {
+  position: absolute;
+  font-size: 22px;
+  animation: floatHeart 10s linear infinite;
+  opacity: 0;
+}
+@keyframes floatHeart {
+  0% { transform: translateY(100vh); opacity: 0; }
+  15% { opacity: 1; }
+  100% { transform: translateY(-10vh) translateX(var(--x)); opacity: 0; }
+}
+
+/* PARTICLES */
+.particle {
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  background: rgba(255,255,200,0.35);
+  border-radius: 50%;
+  animation: floatParticle 12s linear infinite;
+  opacity: 0;
+}
+@keyframes floatParticle {
+  0% { transform: translateY(100vh); opacity: 0; }
+  20% { opacity: 1; }
+  100% { transform: translateY(-10vh) translateX(var(--x)); opacity: 0; }
+}
+
+/* BOOK */
+.book-container {
+  perspective: 2200px;
+}
+
+.book {
+  position: relative;
+  width: 520px;
+  height: 460px;
+}
+
+.page {
+  position: absolute;
+  inset: 0;
+  background: #faf6ee;
+  padding: 36px;
+  overflow-y: auto;
+  box-shadow: 0 30px 60px rgba(0,0,0,0.35);
+  backface-visibility: hidden;
+}
+
+.front {
+  z-index: 2;
+  transform-origin: left center;
+}
+
+.back {
+  z-index: 1;
+}
+
+h2 {
+  font-family: 'Playfair Display', serif;
+  color: #7a1e1e;
+}
+
+p {
+  line-height: 1.8;
+  color: #444;
+}
+
+/* HIGHLIGHT */
+.highlight {
+  background: linear-gradient(transparent 60%, rgba(255,180,180,0.6));
+  padding: 2px 4px;
+  border-radius: 4px;
+}
+
+/* CONTROLS */
+.controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.controls button {
+  padding: 10px 18px;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: none;
+  background: #ff4d6d;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.controls button:hover {
+  background: #ff1a40;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  body {
+    justify-content: flex-start;
+    padding-top: 40px;
+  }
+
+  .book {
+    width: 92vw;
+    min-height: 65vh;   /* 🔥 important */
+  }
+
+  .page {
+    min-height: 65vh;  /* 🔥 important */
+    padding: 28px;
+  }
+}
