@@ -47,7 +47,7 @@ And there’s a loveletter for your birthday too – Maybe the Last from me for 
   {
     title: "My possessiveness",
     text: `
-      It was always to protect you. It was always so that nobody takes away you from me. But I believe – excess of anything is dangerous. Now I am being honest – I find no problem with any of your friends except those I find a threat to our bond. (Read along - you will find out what threat actually means). I trust you. I know you will never resemble feelings for your ex-crush ever again, and I know it too, you would never let any boy touch you. I was over protective and in that I forgot you had a life as well. I genuinely apologise for hindering your life. I’ve understood my mistake. Ankit, Rebanta – eder theke dure thakte boltam – kno ki I don’t find their character good – I believe – they haveleft no girl they ahdnt discussed. Archisman – bhai o mukher samne propose korechilo and even asked me to move away – he has to face the consequences. Nilanjan – cheap reels pathato , limit er maa baap janto na bhai, mukhe jaa asto bole dito– amake omni purono schooler kono friend korle tor o matha groom hotoi bhai. And yes, Ex Crushes- Mayuk – vuz toder crush ta mutual chilo – you both had feelings. Aishik – oi mitthe kotha bolar jhograr po ami or kotha ar jiboneo tuli ni – just so that u never regret honesty – Sourasis dadar niyeo to ami kichu boli ni . Shreejan niye bolechi karon you found something better in him than me – maybe anything – I don’t know and I don’t want to know– that’s the reason you had a crush on him and not me. 
+      It was always to protect you. It was always so that nobody takes away you from me. But I believe – excess of anything is dangerous. Now I am being honest – I find no problem with any of your friends except those I find a threat to our bond. (Read along - you will find out what threat actually means). I trust you. I know you will never resemble feelings for your ex-crush ever again, and I know it too, you would never let any boy touch you. I was over protective and in that I forgot you had a life as well. I genuinely apologise for hindering your life. I’ve understood my mistake. Ankit, Rebanta – eder theke dure thakte boltam – kno ki I don’t find their character good – I believe – they haveleft no girl they hadnt discussed. Archisman – bhai o mukher samne propose korechilo and even asked me to move away – he has to face the consequences. Nilanjan – cheap reels pathato , limit er maa baap janto na bhai, mukhe jaa asto bole dito– amake omni purono schooler kono friend korle tor o matha groom hotoi bhai. And yes, Ex Crushes- Mayuk – vuz toder crush ta mutual chilo – you both had feelings. Aishik – oi mitthe kotha bolar jhograr por ami or kotha ar jiboneo tuli ni – just so that u never regret honesty – Sourasis dadar niyeo to ami kichu boli ni . Shreejan niye bolechi karon you found something better in him than me – maybe anything – I don’t know and I don’t want to know– that’s the reason you had a crush on him and not me. 
 	There is only thing - “Nobody should think they have a chance” – amar possessiveness kome jeto with time- as you got to know u better. Bhai tor o toh 6 years lagto trust korte – amar toh du baar trust bhengeche -amaro toh atleast oi time ta lagbei.
 
 
@@ -80,13 +80,13 @@ I assumed that you must have seen my text rather properly. I never said that I�
   {
     title: "Trust Issues  ",
     text: `
-     I used to always doubt a person – overprotect you. Because in my entire life , nobody stayed loyal to me. In my life’s statistics , all the two exes , proved to be a disaster. How can I so easily trust someone and my fear causes an earthquake again. The lie about Aishik -it broke all my trust. And I had to heal from that a lot but I started trusting you again. It was a long process, Shrija , Trust me. Sometimes – ‘US’ comes before my self respect thus making it a high time to forget your mistake and continue our story. I am saying this from experience. . I’ve lived life in this field – more than you . I always had the chance to just block you and live off with my life but that’s the very time when we should think of not just our individual interest but our common future.
+     I used to always doubt a person – overprotect you. Because in my entire life , nobody stayed loyal to me. In my life’s statistics , all the two exes , proved to be a disaster. How can I so easily trust someone and my fear caused an earthquake again too soon. The lie about Aishik -it broke all my trust. And I had to heal from that a lot but I started trusting you again. It was a long process, Shrija , Trust me. Sometimes – ‘US’ comes before my self respect thus making it a high time to forget your mistake and continue our story. I am saying this from experience. . I’ve lived life in this field – more than you . I always had the chance to just block you and live off with my life but that’s the very time when we should think of not just our individual interest but our common future.
     `
   },
   {
     title: "Perfectionism ",
     text: `
-      Gardening kokhono korechis? See your dad, or m,aybe – go look at the plants in  your garden. Have you ever seen the branches extruding out and blocking your way in the pavement? Gacher dal ta beriye ele , puro gach ta kete dis na sudhu daal ta katis? Ask your father – does he trim the branches or just uproot the plant? Likewise , will you want to remove the problem from our relationship or just end the relationship. Gardening and relationship , they are so connected.. You nurture both for years to have a great outcome in future.
+      Gardening kokhono korechis? See your dad, or m,aybe – go look at the plants in  your garden. Have you ever seen the branches extruding out and blocking your way in the pavement? Gacher dal ta beriye ele , puro gach ta kete dis na sudhu daal ta katis? Ask your father – does he trim the branches or just uproot the plant? Likewise , will you want to remove the problem from our relationship or just end the relationship. Gardening and relationship , they are so connected.. You nurture both for years to have a great outcome in future. And bhai plant laganor por just efforts diye jete hoy - pure efforts thakle result asbei.
 You know bonsai? They look splendid, don’t they? But do you know , how many times did the gardener chose to just pluck the branches instead of giving up? Think in this way once please!
 
     `
@@ -115,8 +115,8 @@ You remember seibar raager mathai tui amake full day ignore korechilis – onnod
   {
     title: "Problems",
     text: `
-      Your problems are not just your problems . They are our problems. Bhai , if you had to cry – just after talking to someone – then tor amake sedin I boka uchit chilo. I was always thought jealousy was cute until I got to know it could be this dangerous. Amar jealousy chilo – I admit- but ototao chilo na je toke kandte dekhe ami Khushi hobo. You always said communication is the key – but you yourseld seldom communicated your needs. Aree tio amake na bolle , ami janbo ki kore tor jiboneh ki cholche? Ami ki kono tarot reader or mentalist? Haa friends der sathe problem share korle – dil halka hoy , but ora tor sathe sympathesize kora chhara ar ki kore nebe bol toh? Zyada se zyada advice debe je change yourself or change your partner – both of which are equally toxic. Amader relationship er problem ta toh age amake bolbi reh tarpor nahoye onno lokder bolbi. Amake bolle ami nijekei change kore nebo – nijeke adjust kore nebo -but tor problem er jonno toke change korte bolbe na. Amakeo problems gulo bolte hoy shona. 
-When people are in relationship – no problem is their individual problem anymore – it becomes a collective responsibility of the partners to solve it – because the effects of the problem brutally affects the bond they share. Amader relationship janis strong toh chilo – Shilpir kache oto ku-shobdo sunar por o u trusted and loved me. You saw the real me and tbh you felt like home. Ami ekta podcast e dekhechilam – if you want to stay everlong with a person – make them your family . Just like you can’t leave your family – you shouldn’t leave a partner – if you aspire for a future together. Ebar if family creates so many problems – tokhon leave koratai better – that’s trye as well. But in most cases – the mindset of finding a solution to problems is always the best.
+      Your problems are not just your problems . They are our problems. Bhai , if you had to cry – just after talking to someone – then tor amake sedin I boka uchit chilo. I was always thought jealousy was cute until I got to know it could be this dangerous. Amar jealousy chilo – I admit- but ototao chilo na je toke kandte dekhe ami Khushi hobo. You always said communication is the key – but you yourseld seldom communicated your needs. Aree tui amake na bolle , ami janbo ki kore tor jiboneh ki cholche? Ami ki kono tarot reader or mentalist? Haa friends der sathe problem share korle – dil halka hoy , but ora tor sathe sympathesize kora chhara ar ki kore nebe bol toh? Zyada se zyada advice debe je change yourself or change your partner – both of which are equally toxic. Amader relationship er problem ta toh age amake bolbi reh tarpor nahoye onno lokder bolbi. Amake bolle ami nijekei change kore nebo – nijeke adjust kore nebo -but tor problem er jonno toke change korte bolbe na. Amakeo problems gulo bolte hoy shona. 
+When people are in relationship – no problem is their individual problem anymore – it becomes a collective responsibility of the partners to solve it – because the effects of the problem brutally affects the bond they share. Amader relationship janis strong toh chilo – Shilpir kache oto ku-shobdo sunar por o u trusted and loved me. You saw the real me and tbh you felt like home. Ami ekta podcast e dekhechilam – if you want to stay everlong with a person – make them your family . Just like you can’t leave your family – you shouldn’t leave a partner – if you aspire for a future together. Ebar if family creates so many problems – tokhon leave koratai better – that’s true as well. But in most cases – the mindset of finding a solution to problems is always the best.
 
 
 
@@ -147,21 +147,21 @@ Remember I gave a condition – Never lie to me . Yet you did .(Blame game korch
   {
     title: "Love Interest ",
     text: `
-      I can’t disagree. India’r mentality tai omni hocche. Lowkey sometimes tui o dekhis. Amio dekhi. But with age , ekta idgaf attitude chole aste suru koreche amar atleast. Rumours niye kichu bolte chaitam. Dekh life has taught me that amar wife er statements should matter more than any rumour that’s spread. Whatever you say – I believe . Kno ki family I have to make with you and not with people out there. Yes I may cross question but will never trust the rumours . and Loke onek kichu bole and idgaf. You are not my love interest btw but I am interest to foster love with you. And uk what keu friendly gesture korle amar oita prem lage na – life e onek friendly gesture peyechi and ora instantly dada baniye nito amake- so I know this very well – kind gestures are JUST kind gestures. You should also be kind to other people you meet. And haa kind gestures utna hi dikhana jitna tum tolerate kr sako without any anger or jelly – ness , agar koi anjaan ladki mere sath kare . That’s the best way to define a simple boundary.
+      I can’t disagree. India’r mentality tai omni hocche. Lowkey sometimes tui o dekhis. Amio dekhi. But with age , ekta idgaf attitude chole aste suru koreche amar atleast. Rumours niye kichu bolte chaitam. Dekh life has taught me that amar wife er statements should matter more than any rumour that’s spread. Whatever you say – I believe . Kno ki ekta family I have to make with you and not with people out there. Yes I may cross question but will never trust the rumours . and Loke onek kichu bole and idgaf. You are not my love interest btw but I am interested to foster love with you. And uk what keu friendly gesture korle amar oita prem lage na – life e onek friendly gesture peyechi and ora instantly dada baniye nito amake- so I know this very well – kind gestures are JUST kind gestures. You should also be kind to other people you meet. And haa kind gestures utna hi dikhana jitna tum tolerate kr sako without any anger or jelly – ness , agar koi anjaan ladki mere sath kare . That’s the best way to define a simple boundary.
     `
   },
   {
     title: "Self Respect ",
     text: `
      Self Respect is very important a thing. Let me tell you a story. I loved a girl back in August and used to text with her and do you know what she did – She took screenshots of all our texts and forwarded it to her friends. She even told her friends I don’t have a good character – I am a playboy – I used to give loveletters to everyone – in simple terms a complete character assassination …. . And one of her friends even forwarded those ss to my friend -and thus I got to know about the chain. That day she didn’t leave any stone unturned to destroy my image. Another incident – let me tell you – I had a gf very recently – and I was the point of discussion in her friend group . I was mostly insulted and she listened to all those in silence . I felt I should leave – as it showed she had no love for me. But – the last thought that always struck was – Sometimes seeing beyond self respect makes life beautiful. ( Not always  - if that becomes a habit -then one should leave) My self respect was brutally killed but what was more important to me was that – maybe you didn’t know that it would hurt me this much – so first times are always to be forgiven – long relationships e toh second -third time o forgive kore dite hoy and then it would automatically become a habit of the partner to not do things that she does and hurts me . (IF THE PARTNER IS UNDERSTANDING AND GOOD) and I believe you are a good partner.
-
+<br>
 I don’t expect you to be a tarot reader too. I’ll have to communicate my problems and so do you. It was my first time arguing about something I was staunch about. I could’ve expressed my needs in a softer way. Ami to siddho purush noi je sob jani – I also make mistakes – amakeo ek baar khoma kore de na. I’ll make it my habit to never react this way ever again. Ami jantam na toke bolte bhule jabo about me taking pics – kno ki dekh oita hide korar kichu chilo na – haa tui omni single pics nile amaro kharap lagto – ami oita bhabi I ni – amar boro bhul hoye gechi -ebar kokhonoi omni korbo na . ami hide korte chai ni – hide korte hole to ami gaaye chipke chobi tultam and post kortam i na . amar intentions kichu kharap chilo na reh.
 
-
+<br>
 Priyantika Follow – I have no answer to this . You following soumyadeep isn’t a justification from my side. Remember what you said – when you lied about aishik – you have no reason to lie – tui emni mitthe bole diyechilis – amio bhai kono kichu bhebe chinte follow kori ni – ami emni I follow kore diyechilam . Ami sarcastically bolchi na – I am serious, amake maaf kore de please.
 I forgave you every time – dekh tor ki choose koris.
-
-Ekta destiny dekhbi ? Amar bday te computer exam chilo and tor bday er porer din o comp exam I ache. Even the Universe has tied our souls together. 
+<br>
+Ekta destiny dekhbi ? Amar bday te computer exam chilo and tor bday er porer din o comp exam I ache. Even the Universe has tied our souls together. <br>
 janis relationship e thaka kalin amar ekta obbhes chilo – kharap scenarios imagine kora and kanda – maybe imagine korte korte subconsciously it got manifested – I’ve been manifesting you lately everyday – and I am already seeing results
 
     `
@@ -186,30 +186,30 @@ Dekh baby , joto boro hobi dating will turn complex and uk what eka jibon khub k
     text: `
       Tui bolis je I never loved you through actions.
 Ami flex korchi na dekh – but toke mone koriye dicchi.
-Ami eisob bolte kokhonoi chai na – khubi lojja lagche to say I did this and that. But tui amake bola koracchis eisob. This list also contains material gifts. Ami bolchi na dekh poisa diye kine diyechi – eita amar ekdom meaning noi , I just want to remind that oigulo amar love actions chilo – love na thakle ditam na . Please kichu bhul meaning baar koris na . Pleaseeeeeeeee!! 
-Just as a precautionary measure – ami tor similar actions bracket e likhe dicchi – just so that tor eita na lage je tui kichu koris ni , nahole tor mathai ulto palta raag jombe je cheleta flex korche.
+Ami eisob bolte kokhonoi chai na – khubi lojja lagche to say I did this and that. But tui amake bola koracchis eisob. This list also contains material gifts. Ami bolchi na dekh poisa diye kine diyechi – eita amar ekdom meaning noi , I just want to remind that oigulo amar love actions chilo – love na thakle ditam na . Please kichu bhul meaning baar koris na . Pleaseeeeeeeee!!<br> 
+Just as a precautionary measure – ami tor similar actions bracket e likhe dicchi – just so that tor eita na lage je tui kichu koris ni , nahole tor mathai ulto palta raag jombe je cheleta flex korche.<br>
 
-1.	Cadburies on my birthday – ami sedin ar kaoke chocolate di ni except you – karon I just wanted you to feel special. (Tum to mujhe khud ke hath se tiffin bana diye the – what I bought was just readymade. Handmade >>>> readymade)
-2.	The playlist I made out of my favourite songs – (tui o amake baniye diyechilis – with the OG SONG – Jiya tui chhara – you said this song reminds you of me)
-3.	Poems – ami tor jonno prai poems likhi – amar diary te ache – you’ll read when you get my diary. (tui toh amake birthday gift e cute ekta poem diyechilis jeita sobcheye precious chilo infact)
+1.	Cadburies on my birthday – ami sedin ar kaoke chocolate di ni except you – karon I just wanted you to feel special. (Tum to mujhe khud ke hath se tiffin bana diye the – what I bought was just readymade. Handmade >>>> readymade)<br>
+2.	The playlist I made out of my favourite songs – (tui o amake baniye diyechilis – with the OG SONG – Jiya tui chhara – you said this song reminds you of me)<br>
+3.	Poems – ami tor jonno prai poems likhi – amar diary te ache – you’ll read when you get my diary. (tui toh amake birthday gift e cute ekta poem diyechilis jeita sobcheye precious chilo infact)<br>
 4.	I always had you in my prayers. (eitar proof kothar theke debo?)
-5.	September 2nd was my day and computer exam dewar por – when I planned to have a nice talk with you – I faced your vulnerable side for the first time – yes life was little new that day – but tor happy thaka tao ektu amar responsibility . That day I was so happy to see you being vulnerable to me.
-6.	Ami janis proper daily journaling tor jonno start korechilam so that you could live my life too. Age to ami khub irregular bhabe likhtam.
-7.	Ami tor jonno babake na bole cycle e kore market theke gifts kintam (aaapne bhi diya hai mujhko – panda wala bracelet – jeita tui bolechilis pujo kora ache and amader nazar lagbe na and Mercedes wala keychain and janis I always keep that bracelet with me . Keychain ta ami 4 wheeler kinle lagabo forever.
-8.	Ami tor jonno time table o baniye diyechilam ( you made such a nice card for me – kichudin age)
-9.	Food fest e lorai jhogra kore ami tor jonno khabar enechilam. So that we could share a moment together
-10.	Bhai ami loveletter baniyechilam with so much efforts – the first love letter of my life . then baba chhire dewar por o ami giye bairer theke niye esechilam oita . raat 1 tar somoy.  And then also I made another one for you. Wasn’t that love?
-11.	Amar friend circle – I always let everyone know I had a gf .  Even SHS e annual prize nite e – amar pasha pasha sob meyeke ami janiyechilam toder boudi ache.
-12.	Allen ekbar tor niye kharap kotha bolechilo – HE WAS BLOCKED FOR ENTIRE WEEK
-13.	Jedin naima toke disrespect korechilo – I made sure she accounted and faced the consequences – wasn’t that love for you baby?
-14.	Ei je website banalam for you and je arekta banacchi for your birthday (it will not contain any love thing- don’t worry). Ei website gulo ki amar actions noy? Ei je arekta love letter banacchi and ekta video record korlam – eisob ki amr actions noi? I didn't even use the slightest of AI in all these. Sob kichu banalam tutorials dekhe and nijer knowledge theeke.
-15.	Tor samne kaan dhore uthbosh korechilam school e – shona oisob amar actions ki chilo na.
-16.	I bought my panda shirt -only because you nicknamed me panda 
-17.	You remember I sent you 70 reasons to love you and that didn’tcontain a single reason as your body or any sexual appearance. BUT TBH OI SOBKOTA REASONS ARE NOT TRUE -I LOVE YOU FOR NO REASON – IDK WHY BUT THIS IS THE TRUTH.
-18.	Choosing you everyday was also an action sweetheart.
-
-Tui jodi bolis – er moddhe konotai amar actions noi – ami setai mene nebo . Tum raat bolo toh raat – din bolo toh din. Kno ki I always trust your honesty and conscience. 
-
+5.	September 2nd was my day and computer exam dewar por – when I planned to have a nice talk with you – I faced your vulnerable side for the first time – yes life was little new that day – but tor happy thaka tao ektu amar responsibility . That day I was so happy to see you being vulnerable to me.<br>
+6.	Ami janis proper daily journaling tor jonno start korechilam so that you could live my life too. Age to ami khub irregular bhabe likhtam.<br>
+7.	Ami tor jonno babake na bole cycle e kore market theke gifts kintam (aaapne bhi diya hai mujhko – panda wala bracelet – jeita tui bolechilis pujo kora ache and amader nazar lagbe na and Mercedes wala keychain and janis I always keep that bracelet with me . Keychain ta ami 4 wheeler kinle lagabo forever.<br>
+8.	Ami tor jonno time table o baniye diyechilam ( you made such a nice card for me – kichudin age)<br>
+9.	Food fest e lorai jhogra kore ami tor jonno khabar enechilam. So that we could share a moment together<br>
+10.	Bhai ami loveletter baniyechilam with so much efforts – the first love letter of my life . then baba chhire dewar por o ami giye bairer theke niye esechilam oita . raat 1 tar somoy.  And then also I made another one for you. Wasn’t that love?<br>
+11.	Amar friend circle – I always let everyone know I had a gf .  Even SHS e annual prize nite e – amar pasha pasha sob meyeke ami janiyechilam toder boudi ache.<br>
+12.	Allen ekbar tor niye kharap kotha bolechilo – HE WAS BLOCKED FOR ENTIRE WEEK<br>
+13.	Jedin naima toke disrespect korechilo – I made sure she accounted and faced the consequences – wasn’t that love for you baby?<br>
+14.	Ei je website banalam for you and je arekta banacchi for your birthday (it will not contain any love thing- don’t worry). Ei website gulo ki amar actions noy? Ei je arekta love letter banacchi and ekta video record korlam – eisob ki amr actions noi? I didn't even use the slightest of AI in all these. Sob kichu banalam tutorials dekhe and nijer knowledge theeke.<br>
+15.	Tor samne kaan dhore uthbosh korechilam school e – shona oisob amar actions ki chilo na.<br>
+16.	I bought my panda shirt -only because you nicknamed me panda <br>
+17.	You remember I sent you 70 reasons to love you and that didn’tcontain a single reason as your body or any sexual appearance. BUT TBH OI SOBKOTA REASONS ARE NOT TRUE -I LOVE YOU FOR NO REASON – IDK WHY BUT THIS IS THE TRUTH.<br>
+18.	Choosing you everyday was also an action sweetheart.<br>
+<br>
+Tui jodi bolis – er moddhe konotai amar actions noi – ami setai mene nebo . Tum raat bolo toh raat – din bolo toh din. Kno ki I always trust your honesty and conscience. <br>
+<br>
 Dekh ami ekbaro ei mentality te likhi ne je toke guilt feel korabo – burden feel korabo about all these that I have done for you . ami just toke mone koriye dilam – kno ki you said I never express love through actions
 
 
@@ -228,84 +228,84 @@ And yes “boys” were a reason too – oita ektu pore discuss korchi dara
   {
     title: "My changes and boundaries discussed",
     text: `
-1.	Time management korte hobe- We’ll only talk at night from now on 11p.m. to 12 midnight and emergency hole alada. Baki time e just porasona. School e toh dekha hobei
-2.	Interaction  with Ex / Ex- Crush :-
-a.	EX – I guess it should be a strict NO. No matter how loyal a person is , but once they promised to marry that EX.
-b.	Ex – Crush:- With proper boundaries, getting emotionally attached and obsessed is a strict no. Just proper friends. Kono improper conversation hole, we should report to partners.
-
+1.	Time management korte hobe- We’ll only talk at night from now on 11p.m. to 12 midnight and emergency hole alada. Baki time e just porasona. School e toh dekha hobei<br>
+2.	Interaction  with Ex / Ex- Crush :-<br>
+a.	EX – I guess it should be a strict NO. No matter how loyal a person is , but once they promised to marry that EX.<br>
+b.	Ex – Crush:- With proper boundaries YES but getting emotionally attached and obsessed is a strict no. Just proper friends. Kono improper conversation hole, we should report to partners.<br>
+<br>
     `
   },
   {
     title: "3.	Friendships",
     text: `
-      a.	ANY NUMBER OF FRIENDS hailing from any gender, caste and religion.
-i.	Proper Distance should be maintained.
-ii.	They shouldn’t comment on our relationships.
-iii.	Their advice doesn’t rule our bond.
-iv.	They shouldn’t disrespect any of the partners
-v.	If they anytime confess feelings/flirts or proposes (EVEN AS A JOKE)/ becomes touchy or clingy – DIRECT UNFRIEND 
-Their actions should never let the other partner feel worried. At least I won’t want any of my friend to cause trouble to our relationship.
-vi.	No physical touches in name of friendships!
-vii.	Emotional connection is permitted but not emotional attachment.
-viii.	Friends who are threats according to our partner should not be entertained. For me, Your opinion comes first. (e.g. Srijani and Naima – girls who are really touchy … ) (Aishani Roy was also touchy – but I scolded her one day)
-ix.	Our actions should never make them feel they have a chance on us. 
-x.	Explicit Boundaries to be maintained if our partner feels insecure. (Atleast from my side – I’ll maintain extra boundary if you feel insecure)
-4.	Colleagues, Acquittances and Miscellaneous: -
-From my End
-a.	Any guy sitting next to you is not at all a problem as long as he sat next to you only because he wanted to sit beside you. That’s trying on a girl tbh.
-I am not so toxic je kono chele bosbe na tor pashe eita bole debo. Bhai jodi seats nei , tahole bosuk na , no problem . But just because you are sitting and that’s why he sat beside you – then that’s a problem.
-b.	Office – College – Public Transport – 
-Ami ektu baje chilam je eisob e beshi bhabtam. But dekh I trust you. Jar songe kotha bolar bol , I wont be jealous – just two things
-1.	Amake ignore kore , onnor sathe kotha bolis na. 
-2.	And kichu emon thake , jeita u think that I should know -then amake bole dis , gather the courage to just tell me , I’ll never make you regret your honesty.
-3.	Touch is strict no!
-4.	And kaoke pocchondo ese thakle , amake janiye dis , jodi ami or moto hote na pari tahole ami nije toke or songe relationship e aniye debo , but toke amake bolte hobe age purota. Je ei cheletake amar pocchondo hoyeche – I want him. I’ll always support you. 
+      a.	ANY NUMBER OF FRIENDS hailing from any gender, caste and religion.<br>
+i.	Proper Distance should be maintained.<br>
+ii.	They shouldn’t comment on our relationships.<br>
+iii.	Their advice doesn’t rule our bond.<br>
+iv.	They shouldn’t disrespect any of the partners<br>
+v.	If they anytime confess feelings/flirts or proposes (EVEN AS A JOKE)/ becomes touchy or clingy – DIRECT UNFRIEND <br>
+Their actions should never let the other partner feel worried. At least I won’t want any of my friend to cause trouble to our relationship.<br>
+vi.	No physical touches in name of friendships!<br>
+vii.	Emotional connection is permitted but not emotional attachment.<br>
+viii.	Friends who are threats according to our partner should not be entertained. For me, Your opinion comes first. (e.g. Srijani and Naima – girls who are really touchy … ) (Aishani Roy was also touchy – but I scolded her one day)<br>
+ix.	Our actions should never make them feel they have a chance on us. <br>
+x.	Explicit Boundaries to be maintained if our partner feels insecure. (Atleast from my side – I’ll maintain extra boundary if you feel insecure)<br>
+4.	Colleagues, Acquittances and Miscellaneous: -<br>
+From my End<br>
+a.	Any guy sitting next to you is not at all a problem as long as he didn't sit next to you just because he wanted to sit beside you. That’s trying on a girl tbh.<br>
+I am not so toxic je kono chele bosbe na tor pashe eita bole debo. Bhai jodi seats nei , tahole bosuk na , no problem . But just because you are sitting and that’s why he sat beside you – then that’s a problem.<br>
+b.	Office – College – Public Transport – <br>
+Ami ektu baje chilam je eisob e beshi bhabtam. But dekh I trust you. Jar songe kotha bolar bol , I wont be jealous – just two things<br>
+1.	Amake ignore kore , onnor sathe kotha bolis na. <br>
+2.	And kichu emon thake , jeita u think that I should know -then amake bole dis , gather the courage to just tell me , I’ll never make you regret your honesty.<br>
+3.	Touch is strict no!<br>
+4.	And kaoke pocchondo ese thakle , amake janiye dis , jodi ami or moto hote na pari tahole ami nije toke or songe relationship e aniye debo , but toke amake bolte hobe age purota. Je ei cheletake amar pocchondo hoyeche – I want him. I’ll always support you. <br>
 
     `
   },
   {
     title: "5.	Clothes",
     text: `
-     Eitar niye ageo bollam , but complete clarification diye dicchi.
-Base: - “Wear anything – but vulgarity koris na”
-a.	Cleavage dekhano dress sobai pore and infact Saree teo dekhai. I don’t find it vulgar anymore , but kichu dress thake jeitate like puro cleavage tai dekhacche, mane dress is completely based to show the complete cleavage – That’s vulgar in my opinion. Arekta tate to cleavage ar thakei na – no bra , just duto nipples and breast covered thake and majhkhane purota khola – eisob toh bhai ami aar ki bolbo . Deep neck kurtis , and infact deep crop tops , eisob ke self confidence er jonno cleavage dekhano.
-b.	Crop Tops  -   was never a problem but crop tops ko crop tops hi rehne dena – don’t make it bra-sized – maybe u don’t know , but bra types o crop tops pawa jai ajkal . ami onek research korechi – so that pore arr life e omni jhogra na hoy amader 
-c.	Thighs  - no such opinion – just cover your butts properly and ekta hoy underwear er thekeo chhoto frocks – denim kaporer – oita vulgar – kichu baki thake na dekhano. But haa short porle bosar somoy thik kore bosis and cleavage dress thakle nichu hobar somoy , just ektu careful thakis – dekh ik eigulo tui already janis – but pore aar jhogra chai na – tai puropori bolchi
-d.	Swimsuits – bhai I didn’t know swimsuits different types er hoy – ami ekta bikini typer swimsuits dekhechilam which had the butts open and mane lower part ta lingerie type er chilo  - just covering the vagine and straps gulo uporer dike tana chilo - tai sebar ami naa bole diyechilam , but jeita normal swimsuits – they are okay bhaiii – no offense.
-e.	This is a little controversial. Ami toke usually konotate badha debo na but if I feel somewhere you are going , and you should change your dress – maybe due to my threat or something else, please mene jas . ami khub rarely bolbo and toke ami reason tao debo why.
-f.	That day you were saying to wear these dresses just once a year – but I feel you should wear occasionally even if that means twice – thrice or any times. Regular bolchi na but events wevents thaklo and oi dress ta suit korbe and tor porte icche korlo , then porte paris.
-g.	And dress jodi khubi bold hoy, refrain from posting on social media. 
-
-Ami eto gyaan dicchi on dresses – dekh cheleder dress e oto variations nei and I always like love to wear full length dresses – comfort lage
-And one more – idk your mind, so jodi kono points lagche je is obstructing your freedom in unhealthy manner, please call it out and let me know what exactly is the issue. I’d love to have a deeper insight, maybe my thought process is wrong. Not just about dresses, about anything in the entire boundary lists.
+     Eitar niye ageo bollam , but complete clarification diye dicchi. Dekh amar eisob bolte bolte khub authoratative lagche - but ekta future er jonno bolte hocche -so that we don't argue anymore ever on these matters.<br>
+Base: - “Wear anything – but vulgarity koris na”<br>
+a.	Cleavage dekhano dress sobai pore and infact Saree teo dekhai. I don’t find it vulgar anymore , but kichu dress thake jeitate like puro cleavage tai dekhacche, mane dress is completely based to show the complete cleavage – That’s vulgar in my opinion. Arekta tate to cleavage ar thakei na – no bra , just duto nipples and breast covered thake and majhkhane purota khola – eisob toh bhai ami aar ki bolbo . Deep neck kurtis , and infact deep crop tops , eisob ke self confidence er jonno cleavage dekhano.<br>
+b.	Crop Tops  -   was never a problem but crop tops ko crop tops hi rehne dena – don’t make it bra-sized – maybe u don’t know , but bra types o crop tops pawa jai ajkal . ami onek research korechi – so that pore arr life e omni jhogra na hoy amader <br>
+c.	Thighs  - no such opinion – just cover your butts properly and ekta hoy underwear er thekeo chhoto frocks – denim kaporer – oita vulgar – kichu baki thake na dekhano. But haa short porle bosar somoy thik kore bosis and cleavage dress thakle nichu hobar somoy , just ektu careful thakis – dekh ik eigulo tui already janis – but pore aar jhogra chai na – tai puropori bolchi<br>
+d.	Swimsuits – bhai I didn’t know swimsuits different types er hoy – ami ekta bikini typer swimsuits dekhechilam which had the butts open and mane lower part ta lingerie type er chilo  - just covering the vagine and straps gulo uporer dike tana chilo - tai sebar ami naa bole diyechilam , but jeita normal swimsuits – they are okay bhaiii – no offense.<br>
+e.	This is a little controversial. Ami toke usually konotate badha debo na but if I feel somewhere you are going , and you should change your dress – maybe due to my threat or something else, please mene jas . ami khub rarely bolbo and toke ami reason tao debo why.<br>
+f.	That day you were saying to wear these dresses just once a year – but I feel you should wear occasionally even if that means twice – thrice or any times. Regular bolchi na but events wevents thaklo and oi dress ta suit korbe and tor porte icche korlo , then porte paris.<br>
+g.	And dress jodi khubi bold hoy, refrain from posting on social media. <br>
+<br>
+Ami eto gyaan dicchi on dresses – dekh cheleder dress e oto variations nei and I always like love to wear full length dresses – comfort lage<br>
+And one more – idk your mind, so jodi kono points lagche je is obstructing your freedom in unhealthy manner, please call it out and let me know what exactly is the issue. I’d love to have a deeper insight, maybe my thought process is wrong. Not just about dresses, about anything in the entire boundary lists.<br>
 
     `
   },
   {
     title: "6.	Personal Life",
     text: `
-     a.	Honesty and Transparency – is a must from both sides.
-b.	We’ll communicate no matter what.
-c.	We fight, we fix, we stay.
-d.	Love ourselves first.
-e.	Our partners are not responsible for our own happiness.
-f.	No shouting. (You can molest me though – I won’t mind)
-g.	Privacy naam er jinish relationship e dujonei anbe na – We both should know what’s happening in each other lives.
-h.	Never hide things – none of us should find out anything – no matter how small .E.G.  Even if you have my account’s password – I’ll still inform you if any new girl texts me suspiciously
-i.	Ego ta ektu relationship theke door e rakhbo
-j.	And treat each other with empathy – I have to understand  - It’s my partners first and only life as well.
-k.	Always keep partner informed about our whereabouts
-l.	Drinking, Smoking or any intoxicating Substance – No
-m.	Having kids is a personal choice
-n.	Clubbing strict NO. Clubs e onek baje kaj hoy when a person loses their senses
-o.	First of all Drinks is to be avoided . Drink korle amra eksathe korbo – or if not , rarely with same gender friends only – kno ki drink korar por amra nijeo jani na ki kore felbo – and oi mistakes amra na chaileo kore felte pari and then we’ll permanently lose each other. 
-p.	College e prom nights e – No dancing with opposite gender friends . Touch kore kore toh ekdomi na. Ebar oi group dance hoy – oita toh normal with any gender friends – but oi couple dance ba trio / quad dance – naaa, ekdom naa
-q.	Life may get busy – but we will have to make time for partner
-r.	We should be our own bestfriends , mane tui amar home girl , ami tor home boy
-s.	You can have any career choice – but not actress – khub  bicchiri oi industry – films pawar jonno sex korte hoy, ami ototao open minded noi je I’ll let you have romantic moments with other people.
-Amar Janish khub bhoi lagche , tor kono point pocchondo na hole – tui aabr rege jabi , ami bhai hath jor kore bolchi – kichu pocchondo na hole much khule bole fel , ami sunbo please.
-I want to know if any of these points in the complete list is inappropriate or must be amended. Ami sobkichu kokhonoi janbo na, I want you to speak up as well.
-
+     a.	Honesty and Transparency – is a must from both sides.<br>
+b.	We’ll communicate no matter what.<br>
+c.	We fight, we fix, we stay.<br>
+d.	Love ourselves first.<br>
+e.	Our partners are not responsible for our own happiness.<br>
+f.	No shouting. (You can molest me though – I won’t mind)<br>
+g.	Privacy naam er jinish relationship e dujonei anbe na – We both should know what’s happening in each other lives.<br>
+h.	Never hide things – none of us should find out anything – no matter how small .E.G.  Even if you have my account’s password – I’ll still inform you if any new girl texts me suspiciously<br>
+i.	Ego ta ektu relationship theke door e rakhbo<br>
+j.	And treat each other with empathy – I have to understand  - It’s my partners first and only life as well.<br>
+k.	Always keep partner informed about our whereabouts<br>
+l.	Drinking, Smoking or any intoxicating Substance – No<br>
+m.	Having kids is a personal choice<br>
+n.	Clubbing strict NO. Clubs e onek baje kaj hoy when a person loses their senses<br>
+o.	First of all Drinks is to be avoided . Drink korle amra eksathe korbo – or if not , rarely with same gender friends only – kno ki drink korar por amra nijeo jani na ki kore felbo – and oi mistakes amra na chaileo kore felte pari and then we’ll permanently lose each other. <br>
+p.	College e prom nights e – No dancing with opposite gender friends . Touch kore kore toh ekdomi na. Ebar oi group dance hoy – oita toh normal with any gender friends – but oi couple dance ba trio / quad dance – naaa, ekdom naa<br>
+q.	Life may get busy – but we will have to make time for partner<br>
+r.	We should be our own bestfriends , mane tui amar home girl , ami tor home boy<br>
+s.	You can have any career choice – but not actress – khub  bicchiri oi industry – films pawar jonno sex korte hoy, ami ototao open minded noi je I’ll let you have romantic moments with other people.<br>
+Amar Janish khub bhoi lagche , tor kono point pocchondo na hole – tui aabr rege jabi , ami bhai hath jor kore bolchi – kichu pocchondo na hole mukh khule bole fel , ami sunbo please.<br>
+I want to know if any of these points in the complete list is inappropriate or must be amended. Ami sobkichu kokhonoi janbo na, I want you to speak up as well.<br>
+<br>
 
 
     `
@@ -315,7 +315,7 @@ I want to know if any of these points in the complete list is inappropriate or m
     text: `
       And sesh ebar korchi,
 
-Dekh DON’T REPLY TO ME INSTANTLY – RETHINK – TAKE TIME – TELL ME ON THE LAST DAY OF EXAMINATION – MAYBE YOU MAY FEEL NOW THAT YOU SHOULD RETURN AND LATER YOU THINK YOU SHOULDN’T OR VICE VERSA .  TAKE TIME – THINK AND GIVE YOUR LIFE THE BEST DECISION. OTHERWISE IF YOU ARE STAUCH ENOUGH TO RETURN – I am always yours… My arms are always open for you . I know you want me back , I know you are just angry – I know my Shrija really well. I love you shona……. 
+Dekh DON’T REPLY TO ME INSTANTLY – RETHINK – TAKE TIME , PLEASE DON'T RUSH – TELL ME ON THE LAST DAY OF EXAMINATION IF YOU WANT TO TAKE TIME – OTHERWISE IF YOU ARE STAUNCH ENOUGH TO RETURN – I am always yours… My arms are always open for you . I know you want me back , I know you are just angry – I know my Shrija really well. I love you shona……. 
 Ragis na please 
 
     `
@@ -323,8 +323,8 @@ Ragis na please
   {
     title: "Think of US please",
     text: `
-     Now read
-	People make mistakes.  Ask yourself – Didn’t  you never make mistakes in life? I am also promising to never repeat again. Have some compassion in your heart. Don’t become a bitch – Your name resembles – Maa Lakshmi – The kindest of the Kinds. Don’t let our beautiful story end so easily. High School relationships don’t last – people say this. Why not just prove them wrong. If you feel , your studies is getting hampered, we can put strict restrictions, love can even foster in silence. Even I also want to impose strict restrictions, in chatting duration. If you hate physical touches – I will promise to never propose to kiss/hug or even touch before we marry. No sexting , nothing. Just You and Me. Even the Shiv Puran Says -Every sin is forgivable through complete devotion. Ami tor kache abar amar POV niye elam karon er por tor feelings fade hoye jabe . dry hoye jabe and then ami bolleo kono labh thakbe na . your heart will forget me . Jotodin tui rege achis – totodin u have feelings for me and then you forget me forever . People say , Je ekbar chole jete pare , se baar baar jete pare. But I believe universe separates the soulmates for once , just so that they could know the value of love. I have started to love myself , have healthy possessiveness, progressive minded and I am becoming the person you wanted, I am becoming what I used to say in the initial days of relationships. 
+     Now read<br>
+	People make mistakes.  Ask yourself – Didn’t  you ever make mistakes in life? I am also promising to never repeat again. Have some compassion in your heart. Don’t become a bitch – Your name resembles – Maa Lakshmi – The kindest of the Kinds. Don’t let our beautiful story end so easily. High School relationships don’t last – people say this. Why not just prove them wrong. If you feel , your studies is getting hampered, we can put strict restrictions, love can even foster in silence. Even I also want to impose strict restrictions, in chatting duration. If you hate physical touches – I will promise to never propose to kiss/hug or even touch before we marry. No sexting , nothing. Just You and Me. Even the Shiv Puran Says -Every sin is forgivable through complete devotion. Ami tor kache abar amar POV niye elam karon er por tor feelings fade hoye jabe . dry hoye jabe and then ami bolleo kono labh thakbe na . your heart will forget me . Jotodin tui rege achis – totodin u have feelings for me and then you may forget me forever . People say , Je ekbar chole jete pare , se baar baar jete pare. But I believe universe separates the soulmates for once , just so that they could know the value of love. I have started to love myself , have healthy possessiveness, progressive minded and I am becoming the person you wanted, I am becoming what I used to say in the initial days of relationships. 
 Just think once, Will your ego be staunch enough – the day you see anyone burning on the pyre ,go visit the shamshan sometimes – It will teach you the value of human  bonds and the disastrous effects of ego. I am not blaming you Shrija , I am just offering you my prayers. I worship you…
 Last time , Only one of all bucket lists was unfulfilled , You have the golden chance to  fulfill the one that was left. I wanted a girl to crush on me before we enter the relationship. We were in a relationship before and there is a high chance – you may have a crush on me , you may have likings for me , we can enter into a relationship. Don’t you think? But keep a note , if you have no likings or feelings left for me , if you don’t miss our relationships, if you don’t at all love me  - Please don’t return – It’s sad to say , but in that relation , you’ll just exist and not be a part – and end up leaving me or cheating on me very soon……. I hope this isn’t a case , I pray you still have feelings for me . Though it’s a trend that people lose feelings for me real quick , I hope this didn’t happen this time , and if it happened , I was never meant for a lifelong bond. See I don’t want anyone better – Ik there are many better people , but holding on to the same person is love. And I chose you for some reason , and that’s enough to stay with you for seven lives and beyond in any living form . Everyone has become a lesson , never a story. For once why don’t you be my co-author in writing our story? And uk what God never gave me power to change this much for any ex , he gave me this time – Maybe we are meant to be together.
 Aaja Piya tohe Pyaar du ………..
@@ -425,12 +425,12 @@ still chooses you.<br>
       With utter honesty – I am saying
 I have changed and rectified all my mistakes. I have brought in me the personality that You always wanted. Still If you don’t choose me  and find someone else in future- I’ll have my answer – “You need someone with a better looking face and physical character” And that won’t hurt me . I am used to being dumped….
 
-I’ll never propose you again . I’ll not cry , I’ll not do any nekamo – But a part of me will always long for that unfinished book forever. The book had the potential , just its authors lacked efforts…….. You know what , I won’t call you after this anymore , karon ekta limit er por beg kore kaoke peye geleo – ar sei bhalobasha ta thakbe na.
-
+I’ll never propose you again . I’ll not cry , I’ll not do any nekamo – But a part of me will always long for that unfinished book forever. The book had the potential , just its authors lacked efforts…….. You know what , I won’t call you to return after this anymore , karon ekta limit er por beg kore kaoke peye geleo – ar sei bhalobasha ta thakbe na.
+<br>
 I WAS STRAIGHTFORWARD THIS TIME – UNLIKE HUMAN RACE – I AM STRAIGHTFORWARD – YOU SAID YOU LIKE STRAIGHTFORWARDNESS
-
-BTW – are you wearing henley tops this birthday? You would look splendid in them…..
-Note :-This is not a whatsapp text , so technically you shouldn’t block me from anywhere , you can just delete the webpage – that’s all. If you don’t accept with what I said, we’ll  both move on in our lives , - but a beautiful story will always have a longing left to be finished ,  the book will always have the guilt to remain unfinished.
+<br>
+BTW – are you wearing henley tops this birthday? You would look splendid in them….. <br>
+Note :-This is not a whatsapp text , so technically you shouldn’t block me from anywhere , you can just delete the webpage – that’s all. If you don’t accept with what I said, we’ll  both move on in our lives , - but a beautiful story will always have a longing left to be written ,  one of the author of the book will always have the guilt to let the book remain unfinished.
 
     `
   }
